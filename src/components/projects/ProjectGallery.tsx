@@ -30,6 +30,9 @@ interface Project {
 
 interface ProjectGalleryProps {
   projects?: Project[];
+  viewType?: "grid" | "list";
+  searchQuery?: string;
+  categoryFilter?: string;
 }
 
 const ProjectGallery = ({ projects = [] }: ProjectGalleryProps) => {
@@ -197,9 +200,7 @@ const defaultProjects: Project[] = [
               title={project.title}
               description={project.description}
               thumbnailUrl={project.thumbnail}
-              technologies={project.technologies}
-              viewType={viewType}
-              category={project.category}
+              technologies={project.technologies.map((name) => ({ name }))}
             />
           ))}
         </div>

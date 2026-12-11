@@ -23,13 +23,15 @@ dist-ssr
 *.sln
 *.sw?
 
-!node_modules/.vite
+# Keep node_modules fully ignored
+.firebase/
+gemini-code-*
 
 **/tempobook/dynamic/
 **/tempobook/storyboards/
 
 core
 
-.github/
+# Allow GitHub Actions workflows in .github/
 
 .vercel

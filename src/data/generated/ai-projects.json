@@ -1,0 +1,46 @@
+[
+  {
+    "id": "proj-pyduolearn",
+    "slug": "pyduolearn",
+    "category": "ai-projects",
+    "title": "PyDuoLearn",
+    "summary": "Gamified interactive Python learning platform with real-time browser sandbox execution, automated quizzes, and AI feedback.",
+    "contentMarkdown": "# PyDuoLearn\n\nAn interactive educational platform designed to gamify Python programming for learners of all levels.\n\n### Key Highlights\n- **Live Web REPL**: Run code directly without local setup.\n- **Bite-Sized Challenges**: Progress through structured levels inspired by Duolingo.\n- **Intelligent Feedback**: Real-time error analysis helping beginners fix syntax errors faster.\n\n[Launch PyDuoLearn](https://pyduolearn-1002923438500.asia-southeast1.run.app/)",
+    "coverImage": "/images/learning.jpg",
+    "featured": true,
+    "date": "2026-11-10",
+    "tags": ["Python", "Cloud Run", "EdTech", "AI", "React"],
+    "githubUrl": "https://github.com/WhiteHatHud",
+    "liveUrl": "https://pyduolearn-1002923438500.asia-southeast1.run.app/",
+    "architecture": "Full-stack cloud-native deployment on Google Cloud Run with scalable containerized runners."
+  },
+  {
+    "id": "proj-duedilly",
+    "slug": "duedilly",
+    "category": "ai-projects",
+    "title": "DueDilly",
+    "summary": "AI-assisted automated due diligence and business compliance engine analyzing financial reports and audit trails.",
+    "contentMarkdown": "# DueDilly (UAT)\n\nAutomated risk-scoring and compliance due diligence workflow tool built for fast business verification.\n\n### Key Highlights\n- **Automated Document Parsing**: Extracts line items and flags discrepancies from audit uploads.\n- **Risk Heatmap**: Visual risk stratification and automated executive summary generation.\n- **UAT Ready**: Live testing environment on Google Cloud Run.\n\n[Launch DueDilly UAT](https://duedilly-uat-gqthvx5oha-as.a.run.app/)",
+    "coverImage": "/images/projects/project1.png",
+    "featured": true,
+    "date": "2026-11-05",
+    "tags": ["AI", "Cloud Run", "Compliance", "FinTech", "TypeScript"],
+    "githubUrl": "https://github.com/WhiteHatHud",
+    "liveUrl": "https://duedilly-uat-gqthvx5oha-as.a.run.app/",
+    "architecture": "Secured Google Cloud Run microservice with automated document indexing."
+  },
+  {
+    "id": "proj-wfhubby",
+    "slug": "portfolio-ai-agent",
+    "category": "ai-projects",
+    "title": "wfhubby.com Platform",
+    "summary": "Headless developer portfolio & multi-domain content system with build-time Google Drive synchronization and Three.js 3D Bento integration.",
+    "contentMarkdown": "# wfhubby.com Platform\n\nHigh-performance dark-mode static website engineered with Vite, React 18, Three.js 3D bento interactions, and Google Cloud Firebase hosting.",
+    "coverImage": "/images/wfhlogo1.png",
+    "featured": true,
+    "date": "2026-11-13",
+    "tags": ["Three.js", "React", "Vite", "Firebase", "TailwindCSS"],
+    "githubUrl": "https://github.com/WhiteHatHud/NewBlogSite",
+    "liveUrl": "https://wfhubby.com"
+  }
+]

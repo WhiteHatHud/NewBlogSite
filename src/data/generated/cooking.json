@@ -1,0 +1,147 @@
+[
+  {
+    "id": "cook-1",
+    "slug": "sup-kambing",
+    "category": "cooking",
+    "title": "Rich Spiced Sup Kambing",
+    "summary": "Hearty Indonesian mutton soup slow-cooked with warming spices, shallots, and rich aromatics for deep savory comfort.",
+    "contentMarkdown": "# Rich Spiced Sup Kambing\n\nA signature family favorite simmered over low heat with crushed cardamom, cinnamon bark, cloves, and tender mutton ribs.\n\n### Preparation Steps\n1. Parboil the mutton ribs with ginger slices for 10 minutes, then drain to remove impurities.\n2. Sauté pounded shallots, garlic, lemongrass, and dry spices until fragrant.\n3. Simmer mutton in fresh water with the spice paste for 90 minutes until fork-tender.\n4. Garnish with fried shallots, Chinese celery, fresh lime juice, and spicy sambal kecap.",
+    "coverImage": "/images/cooking/14SupKambing.png",
+    "featured": true,
+    "date": "2026-10-18",
+    "tags": ["Soup", "Indonesian", "Comfort Food", "Mutton"],
+    "meta": {
+      "prepTime": "20 mins",
+      "cookTime": "90 mins",
+      "servings": 6,
+      "ingredients": [
+        "1kg Mutton Ribs / Meat cut into chunks",
+        "2 Lemongrass stalks, bruised",
+        "4 Cardamom pods, 2 Star anise, 1 Cinnamon stick",
+        "8 Shallots & 5 Garlic cloves (finely minced)",
+        "2 tbsp Ghee or Cooking oil",
+        "Lime wedges & Fried crispy shallots"
+      ]
+    }
+  },
+  {
+    "id": "cook-2",
+    "slug": "korean-fried-chicken",
+    "category": "cooking",
+    "title": "Double-Fried Crispy Korean Chicken",
+    "summary": "Ultra-crunchy double-fried chicken glazed in a sticky, sweet, and fiery gochujang garlic sauce.",
+    "contentMarkdown": "# Double-Fried Crispy Korean Chicken\n\nThe secret to the crunch is potato starch and double frying at two different oil temperatures.\n\n### Method\n1. Marinate chicken thighs with grated ginger, garlic, salt, and black pepper.\n2. Coat evenly in potato starch and fry at 160°C for 7 minutes.\n3. Rest on a wire rack for 5 minutes, then flash-fry at 190°C for 2 minutes.\n4. Toss immediately in warm gochujang glaze and top with toasted sesame seeds.",
+    "coverImage": "/images/cooking/16KoreanChicken.png",
+    "featured": true,
+    "date": "2026-09-30",
+    "tags": ["Main Course", "Korean", "Poultry", "Spicy"],
+    "meta": {
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "ingredients": [
+        "800g Chicken wings/thigh bites",
+        "1 cup Potato starch",
+        "3 tbsp Gochujang paste",
+        "2 tbsp Honey & 1 tbsp Brown sugar",
+        "1 tbsp Soy sauce & 1 tbsp Rice vinegar",
+        "Toasted sesame seeds"
+      ]
+    }
+  },
+  {
+    "id": "cook-3",
+    "slug": "turkish-pide",
+    "category": "cooking",
+    "title": "Golden Turkish Pide",
+    "summary": "Boat-shaped artisan flatbread loaded with spiced minced lamb, melting cheese, and fresh herbs baked at high heat.",
+    "contentMarkdown": "# Golden Turkish Pide\n\nCrisp on the outside with a soft crumb, cradling a spiced meat and cheese filling.",
+    "coverImage": "/images/cooking/17TurkishPide.png",
+    "featured": false,
+    "date": "2026-09-12",
+    "tags": ["Bread", "Turkish", "Baking", "Lamb"],
+    "meta": {
+      "prepTime": "45 mins",
+      "cookTime": "18 mins",
+      "servings": 4,
+      "ingredients": [
+        "400g Bread flour & 7g Active dry yeast",
+        "300g Minced lamb",
+        "1 Onion & 1 Red bell pepper, finely diced",
+        "150g Shredded Mozzarella & Kashkaval cheese",
+        "1 Egg yolk for brushing"
+      ]
+    }
+  },
+  {
+    "id": "cook-4",
+    "slug": "thai-green-curry",
+    "category": "cooking",
+    "title": "Creamy Thai Green Curry",
+    "summary": "Fragrant coconut milk broth infused with fresh green chili paste, kaffir lime leaves, Thai eggplants, and sweet basil.",
+    "contentMarkdown": "# Creamy Thai Green Curry\n\nBalanced, vibrant, and bursting with citrus herbal freshness.",
+    "coverImage": "/images/cooking/18ThaiGreenCurry.png",
+    "featured": false,
+    "date": "2026-08-25",
+    "tags": ["Curry", "Thai", "Coconut Milk", "Spicy"],
+    "meta": {
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "ingredients": [
+        "500g Chicken breast or thigh, sliced",
+        "400ml Coconut cream + 200ml Coconut milk",
+        "3 tbsp Thai green curry paste",
+        "6 Kaffir lime leaves, torn",
+        "1 cup Thai sweet basil leaves"
+      ]
+    }
+  },
+  {
+    "id": "cook-5",
+    "slug": "bakso-instant-upgrade",
+    "category": "cooking",
+    "title": "Upgraded Artisanal Bakso Soup",
+    "summary": "Quick Indonesian meatball comfort soup elevated with garlic bone broth, springy vermicelli, and homemade sambal.",
+    "contentMarkdown": "# Upgraded Artisanal Bakso Soup\n\nHow to turn instant broth into a restaurant-grade Indonesian street food bowl.",
+    "coverImage": "/images/cooking/13BaksoInstant.png",
+    "featured": false,
+    "date": "2026-08-10",
+    "tags": ["Soup", "Indonesian", "Quick Meal"],
+    "meta": {
+      "prepTime": "10 mins",
+      "cookTime": "15 mins",
+      "servings": 2,
+      "ingredients": [
+        "12 Beef bakso meatballs",
+        "1 pack Rice vermicelli or egg noodles",
+        "1 tbsp Crispy garlic oil",
+        "Fresh scallions and fried shallots",
+        "Sambal oelek & Kecap manis to taste"
+      ]
+    }
+  },
+  {
+    "id": "cook-6",
+    "slug": "chocolate-eggs-dessert",
+    "category": "cooking",
+    "title": "Molten Chocolate Dessert Eggs",
+    "summary": "Velvety dark chocolate shell with a luscious whipped mascarpone and salted caramel core.",
+    "contentMarkdown": "# Molten Chocolate Dessert Eggs\n\nA decadent weekend baking experiment with rich cocoa notes and contrasting texture.",
+    "coverImage": "/images/cooking/2ChocEggs.png",
+    "featured": false,
+    "date": "2026-07-28",
+    "tags": ["Dessert", "Chocolate", "Baking"],
+    "meta": {
+      "prepTime": "30 mins",
+      "cookTime": "0 mins",
+      "servings": 6,
+      "ingredients": [
+        "250g 70% Dark chocolate",
+        "150g Mascarpone cheese",
+        "3 tbsp Salted caramel sauce",
+        "1 tsp Pure vanilla bean paste"
+      ]
+    }
+  }
+]

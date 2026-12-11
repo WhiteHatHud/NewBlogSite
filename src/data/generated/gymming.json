@@ -1,0 +1,36 @@
+[
+  {
+    "id": "gym-1",
+    "slug": "push-pull-legs-split",
+    "category": "gymming",
+    "title": "Hypertrophy Push-Pull-Legs (PPL) Protocol",
+    "summary": "Structured 5-day training cycle focusing on progressive overload, compound lifts, and joint longevity.",
+    "contentMarkdown": "# Hypertrophy Push-Pull-Legs Protocol\n\nOptimized for software engineers who spend hours desk-bound and need posterior chain activation along with upper body chest and shoulder development.\n\n### Weekly Split\n- **Monday**: Push (Barbell Incline Press, Dips, Lateral Raises)\n- **Tuesday**: Pull (Weighted Pull-ups, Chest-Supported Rows, Face Pulls)\n- **Wednesday**: Legs & Core (Barbell Squats, Romanian Deadlifts, Bulgarian Splits)\n- **Thursday**: Active Recovery & Mobility\n- **Friday**: Upper Power\n- **Saturday**: Lower Hypertrophy\n- **Sunday**: Rest & Meal Prep",
+    "coverImage": "/images/gymming/gymming.jpg",
+    "featured": true,
+    "date": "2026-10-10",
+    "tags": ["Fitness", "PPL", "Hypertrophy", "Strength"],
+    "meta": {
+      "workoutSplit": "5 Days PPL",
+      "level": "Intermediate",
+      "duration": "60 mins"
+    }
+  },
+  {
+    "id": "gym-2",
+    "slug": "mobility-for-developers",
+    "category": "gymming",
+    "title": "Desk Worker Mobility & Posture Routine",
+    "summary": "Daily 15-minute corrective routine targeting thoracic spine mobility, hip flexor tightness, and scapular control.",
+    "contentMarkdown": "# Desk Worker Mobility Routine\n\nPrevent lower back pain and forward neck posture caused by prolonged programming sessions.",
+    "coverImage": "/images/gymming.jpg",
+    "featured": false,
+    "date": "2026-09-05",
+    "tags": ["Mobility", "Posture", "Health", "Developer Ergonomics"],
+    "meta": {
+      "workoutSplit": "Daily Mobility",
+      "level": "All Levels",
+      "duration": "15 mins"
+    }
+  }
+]

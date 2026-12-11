@@ -1,0 +1,34 @@
+[
+  {
+    "id": "edu-1",
+    "slug": "intentions-in-craftsmanship",
+    "category": "religious-education",
+    "title": "Niyyah (Intention) and Ihsan in Software Craftsmanship",
+    "summary": "Reflections on bringing spiritual intentionality, excellence (Ihsan), and integrity into modern software engineering and technology.",
+    "contentMarkdown": "# Niyyah (Intention) and Ihsan in Software Craftsmanship\n\nEvery line of code written can be an act of worship when done with pure intentions to serve people, provide value, and ease hardship.\n\n> *\"Indeed, Allah loves that when one of you does a work, he performs it with excellence (Ihsan).\"*\n\n### Practical Applications for Developers\n1. **Zero Compromise on Truth**: Writing transparent, clean, and secure software without deception.\n2. **Serving Communities**: Using AI and automation to empower educators, charities, and small families.\n3. **Humility in Knowledge**: Remembering that technological intellect is an Amanah (trust) to be accounted for.",
+    "coverImage": "/images/learning.jpg",
+    "featured": true,
+    "date": "2026-10-22",
+    "tags": ["Islamic Studies", "Ihsan", "Ethics in Tech", "Reflection"],
+    "meta": {
+      "topic": "Islamic Ethics & Technology",
+      "referenceUrl": "https://islamicethics.org"
+    }
+  },
+  {
+    "id": "edu-2",
+    "slug": "khutbah-gratitude-modern-age",
+    "category": "religious-education",
+    "title": "Tazkirah: Shukr (Gratitude) Amidst Digital Distraction",
+    "summary": "Summary points from Friday Tazkirah on cultivating inner peace and presence in an age of hyper-connectivity and endless feeds.",
+    "contentMarkdown": "# Shukr (Gratitude) Amidst Digital Distraction\n\nHow intentional digital fasting and mindful remembrance (Dhikr) restore spiritual clarity in modern work-from-home environments.",
+    "coverImage": "/images/travelling.jpeg",
+    "featured": false,
+    "date": "2026-09-18",
+    "tags": ["Khutbah", "Tazkirah", "Mindfulness", "Shukr"],
+    "meta": {
+      "topic": "Spiritual Well-being",
+      "duration": "12 min read"
+    }
+  }
+]
