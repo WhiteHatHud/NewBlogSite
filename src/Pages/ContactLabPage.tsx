@@ -13,6 +13,7 @@ import {
 import {
   assetUrl,
   getItemSprite,
+  getTrainerSprite,
   getPokemonAnimatedSprite,
   getPokemonStaticSprite,
 } from "@/lib/pokeapi";
@@ -112,15 +113,15 @@ export const ContactLabPage: React.FC = () => {
       <div className="rounded-2xl border-2 border-rose-500/60 bg-gradient-to-r from-rose-950/85 via-zinc-900 to-slate-900 p-5 sm:p-6 shadow-2xl">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <div className="h-16 w-16 rounded-2xl border-2 border-rose-400/50 bg-rose-950/70 flex items-center justify-center shrink-0">
+            <div className="h-16 w-16 rounded-2xl border-2 border-rose-400/50 bg-rose-950/70 flex items-center justify-center shrink-0 overflow-hidden">
               <img
-                src={getPokemonAnimatedSprite(25)}
+                src={getTrainerSprite("oak")}
                 onError={(e) => {
                   (e.currentTarget as HTMLImageElement).src =
                     getPokemonStaticSprite(25);
                 }}
-                alt="Pikachu Lab Assistant"
-                className="h-14 w-14 pixelated object-contain"
+                alt="Professor Oak"
+                className="h-16 w-16 pixelated object-contain"
               />
             </div>
             <div>

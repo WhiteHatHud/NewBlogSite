@@ -16,8 +16,8 @@ import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, CornerDownLeft } from "lucid
 
 const MAP_W = 960;
 const MAP_H = 520;
-const PLAYER_W = 36;
-const PLAYER_H = 36;
+const PLAYER_W = 48;
+const PLAYER_H = 48;
 const MOVE_SPEED = 210; // logical px per second
 
 interface HouseDef {
@@ -614,9 +614,9 @@ export const PixelTown: React.FC = () => {
           />
         </div>
 
-        {/* Playable Pixel Trainer Guy */}
+        {/* Playable Ash Trainer */}
         <div
-          className="absolute pointer-events-none"
+          className="absolute pointer-events-none flex items-end justify-center"
           style={{
             left: `${(playerPos.x / MAP_W) * 100}%`,
             top: `${(playerPos.y / MAP_H) * 100}%`,
@@ -625,7 +625,7 @@ export const PixelTown: React.FC = () => {
             zIndex: 20,
           }}
         >
-          <PixelTrainer direction={direction} step={step} size={42} />
+          <PixelTrainer direction={direction} step={step} size={56} />
         </div>
 
         {/* Screen transition flash when entering a house */}

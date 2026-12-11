@@ -5,7 +5,7 @@ import { getContentByCategory } from "@/lib/content";
 import {
   assetUrl,
   getItemSprite,
-  getPokemonAnimatedSprite,
+  getTrainerSprite,
   getPokemonStaticSprite,
 } from "@/lib/pokeapi";
 import type { ContentItem } from "@/types/content";
@@ -63,15 +63,15 @@ export const ItemShopPage: React.FC = () => {
       <div className="rounded-2xl border-2 border-sky-500/60 bg-gradient-to-r from-sky-950/90 via-slate-900 to-cyan-950/80 p-5 sm:p-6 shadow-2xl">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <div className="h-16 w-16 rounded-2xl border-2 border-sky-400/50 bg-sky-950/80 flex items-center justify-center shrink-0">
+            <div className="h-16 w-16 rounded-2xl border-2 border-sky-400/50 bg-sky-950/80 flex items-center justify-center shrink-0 overflow-hidden">
               <img
-                src={getPokemonAnimatedSprite(479)}
+                src={getTrainerSprite("clerk")}
                 onError={(e) => {
                   (e.currentTarget as HTMLImageElement).src =
                     getPokemonStaticSprite(479);
                 }}
-                alt="Rotom Shopkeeper"
-                className="h-14 w-14 pixelated object-contain"
+                alt="Poké Mart Clerk"
+                className="h-16 w-16 pixelated object-contain"
               />
             </div>
             <div>

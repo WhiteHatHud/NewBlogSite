@@ -3,6 +3,12 @@
 
 const SPRITES_BASE =
   "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites";
+const SHOWDOWN_TRAINERS_BASE =
+  "https://play.pokemonshowdown.com/sprites/trainers";
+
+export function getTrainerSprite(trainerName: string): string {
+  return `${SHOWDOWN_TRAINERS_BASE}/${trainerName}.png`;
+}
 
 export function getPokemonAnimatedSprite(id: number): string {
   return `${SPRITES_BASE}/pokemon/versions/generation-v/black-white/animated/${id}.gif`;
