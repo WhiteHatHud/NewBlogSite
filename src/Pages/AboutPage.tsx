@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: "How can someone reach out to collaborate?",
-    a: "The fastest way is an email to thiswhitecap@gmail.com or a direct connection on LinkedIn.",
+    a: "The fastest way is an email to hudzaifah_taufiq@outlook.com or a direct connection on LinkedIn.",
   },
 ];
 
@@ -73,7 +73,7 @@ export const AboutPage: React.FC = () => {
                 <Linkedin className="h-4 w-4" />
               </a>
               <a
-                href="mailto:thiswhitecap@gmail.com"
+                href="mailto:hudzaifah_taufiq@outlook.com"
                 className="text-zinc-400 hover:text-white"
               >
                 <Mail className="h-4 w-4" />

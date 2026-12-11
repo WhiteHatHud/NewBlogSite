@@ -75,10 +75,10 @@ const STARTERS: StarterOption[] = [
     themeColor: "from-emerald-500/20 to-green-950/60 border-emerald-400/70",
     ringColor: "ring-emerald-400",
     title: "Direct Email — Fast Response",
-    handle: "thiswhitecap@gmail.com",
+    handle: "hudzaifah_taufiq@outlook.com",
     description:
       "The fastest way to reach out for collaborations, hackathons, or community classes.",
-    href: "mailto:thiswhitecap@gmail.com",
+    href: "mailto:hudzaifah_taufiq@outlook.com",
     cta: "SEND EMAIL",
     isExternal: false,
   },
@@ -101,7 +101,7 @@ export const ContactLabPage: React.FC = () => {
   const [copied, setCopied] = useState(false);
 
   const copyEmail = () => {
-    navigator.clipboard.writeText("thiswhitecap@gmail.com");
+    navigator.clipboard.writeText("hudzaifah_taufiq@outlook.com");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };

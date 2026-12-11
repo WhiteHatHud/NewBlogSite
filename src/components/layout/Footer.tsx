@@ -36,7 +36,7 @@ export const Footer: React.FC = () => {
               GitHub
             </a>
             <a
-              href="mailto:thiswhitecap@gmail.com"
+              href="mailto:hudzaifah_taufiq@outlook.com"
               className="hover:text-white transition-colors"
             >
               Contact

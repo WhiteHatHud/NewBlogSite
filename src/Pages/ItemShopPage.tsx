@@ -11,11 +11,16 @@ import {
 import type { ContentItem } from "@/types/content";
 
 const ITEM_SPRITE_BY_SLUG: Record<string, { item: string; price: string; kind: string }> = {
-  pyduolearn: { item: "exp-share", price: "FREE", kind: "WEB APP" },
-  duedilly: { item: "master-ball", price: "UAT", kind: "FINTECH AI" },
-  "portfolio-ai-agent": { item: "town-map", price: "OPEN", kind: "PLATFORM" },
+  duedilly: { item: "master-ball", price: "HACK", kind: "GOOGLE CLOUD • HACK2SKILL" },
+  "star-ai": { item: "star-piece", price: "HACK", kind: "HACX! MS • HTX • SUTD" },
+  buddybeasts: { item: "friend-ball", price: "HACK", kind: "WIT HACKATHON NTU" },
+  lecompliancer: { item: "scope-lens", price: "HACK", kind: "TIKTOK JAM 2025" },
+  officedrama: { item: "tm-psychic", price: "HACK", kind: "GEMINI BUILDATHON" },
+  shopblock: { item: "amulet-coin", price: "SCHOOL", kind: "SCHOOL PROJECT" },
+  "sc2207-database": { item: "tm-normal", price: "SCHOOL", kind: "SC2207 DATABASE" },
+  codedance: { item: "exp-share", price: "SCHOOL", kind: "PYDUOLEARN • LEETCODE" },
   "codebase-refactor-bot": { item: "up-grade", price: "AGENT", kind: "AI AGENT" },
-  "content-sync-daemon": { item: "dubious-disc", price: "DAEMON", kind: "AI AGENT" },
+  "content-sync-daemon": { item: "dubious-disc", price: "AGENT", kind: "AI AGENT" },
 };
 
 function getShopMeta(item: ContentItem, idx: number) {
@@ -34,11 +39,15 @@ export const ItemShopPage: React.FC = () => {
   const agents = getContentByCategory("ai-agents");
   const allItems = [...projects, ...agents];
 
-  const [filter, setFilter] = useState<"all" | "ai-projects" | "ai-agents">("all");
+  const [filter, setFilter] = useState<"all" | "hackathon" | "school" | "ai-agents">("all");
   const visibleItems =
     filter === "all"
       ? allItems
-      : allItems.filter((item) => item.category === filter);
+      : filter === "hackathon"
+      ? projects.filter((p) => p.tags.includes("Hackathon"))
+      : filter === "school"
+      ? projects.filter((p) => p.tags.includes("School"))
+      : agents;
 
   const [selectedId, setSelectedId] = useState<string>(allItems[0]?.id || "");
   const selectedItem =
@@ -97,17 +106,31 @@ export const ItemShopPage: React.FC = () => {
       <div className="flex flex-wrap items-center gap-2">
         {[
           { key: "all", label: "ALL ITEMS", count: allItems.length },
-          { key: "ai-projects", label: "WEB APPS & HACKATHONS", count: projects.length },
+          {
+            key: "hackathon",
+            label: "HACKATHONS",
+            count: projects.filter((p) => p.tags.includes("Hackathon")).length,
+          },
+          {
+            key: "school",
+            label: "SCHOOL PROJECTS",
+            count: projects.filter((p) => p.tags.includes("School")).length,
+          },
           { key: "ai-agents", label: "AI AGENTS", count: agents.length },
         ].map((tab) => (
           <button
             key={tab.key}
             onClick={() => {
-              setFilter(tab.key as "all" | "ai-projects" | "ai-agents");
+              const nextFilter = tab.key as "all" | "hackathon" | "school" | "ai-agents";
+              setFilter(nextFilter);
               const nextList =
-                tab.key === "all"
+                nextFilter === "all"
                   ? allItems
-                  : allItems.filter((i) => i.category === tab.key);
+                  : nextFilter === "hackathon"
+                  ? projects.filter((p) => p.tags.includes("Hackathon"))
+                  : nextFilter === "school"
+                  ? projects.filter((p) => p.tags.includes("School"))
+                  : agents;
               if (nextList[0]) setSelectedId(nextList[0].id);
             }}
             className={`rounded-xl border-2 px-3.5 py-2 font-pixel text-[9px] sm:text-[10px] transition-all ${
